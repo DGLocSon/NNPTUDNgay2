@@ -66,3 +66,19 @@ function listproduct(){
 }
 listproduct();
 
+function listproductforin(){
+    for (const index in products) {
+        const producty = products[index];
+        console.log(producty);
+    }
+}
+listproductforin();
+
+function listproductIsValiable(){
+    let productIsValiable = products.filter(product => product.isValiable === true && product.quantity > 0);
+    console.log("Danh sách sản phẩm đang được bán:");
+    for (const producty of productIsValiable) {
+        console.log(producty);
+    }
+}
+listproductIsValiable();
